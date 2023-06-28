@@ -1,3 +1,3 @@
-**Welcome to the digital_printing wiki!**
+**Welcome to the Phamos Project Add-on wiki!**
 
 # Links
